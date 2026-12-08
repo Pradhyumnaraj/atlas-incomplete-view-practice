@@ -1,5 +1,5 @@
-# Atlas task selector
+# Atlas task selection
 
-Small Python example using dummy task records.
-
-The current default selection returns every task, including completed tasks. The issue describes the intended incomplete-only default.
+- `select_tasks(tasks)` defaults to `incomplete` and returns unfinished tasks in their original order.
+- To include completed and unfinished tasks, use `select_tasks(tasks, "all")`; all tasks are returned in their original order.
+- Selection changes only the returned view. It does not modify or delete stored task records.
